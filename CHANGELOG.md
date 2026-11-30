@@ -6,6 +6,14 @@ versions before `1.0.0` are pre-release and the public API may change between mi
 
 ## [Unreleased]
 
+_No unreleased changes._
+
+## [2.1.1] - 2026-11-30
+
+Three places where the starter did less than the documentation promised: early
+application-log records, SOAP logging through `WebServiceTemplateBuilder`, and the
+access file appender. No API changes.
+
 ### Fixed
 - Application-log records written while the Spring context is still starting —
   above all `Application run failed` after a bean blew up — now carry `env`,
